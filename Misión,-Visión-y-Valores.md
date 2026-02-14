@@ -1,5 +1,3 @@
-Bienvenido a la wiki de FocalSoft!
-
 # FocalSoft
 
 ## Misión
