@@ -4,7 +4,7 @@
 
 Somos **FocalSoft**, hacemos software comercial innovador y auxiliar para empresas desarrolladoras en busca de un producto confiable, eficiente y que provee optimización a sus procesos. 
 
-## Visión 2026
+## Visión 2029
 
 Somos una empresa reconocida en el municipio de Chihuahua que hace entrega de los mejores y más eficiente software del mercado.
 
