@@ -1,0 +1,5 @@
+El proyecto consiste en el desarrollo de una plataforma para la gestión de *releases*, *features* y pruebas de software, enfocada en garantizar la calidad antes de cada liberación. Su objetivo principal es centralizar la información y facilitar el control, seguimiento y validación de los cambios realizados en los sistemas.
+
+La plataforma incluye la mejora en la comunicación entre los equipos involucrados, como Desarrollo, QA y áreas relacionadas, así como el registro y la administración de servicios, *releases*, *features* y casos de prueba. Además, permite una trazabilidad completa entre servicio, *feature* y caso de prueba, la recapitulación de pruebas de regresión, *on demand* y *full regression* por servicio, la búsqueda y el filtrado por *tags*, *fix version* y periodo, la generación de reportes con exportación a Excel, y la visualización de relaciones en la interfaz junto con la documentación de la API.
+
+El proyecto no incluye cambios estructurales en la metodología de desarrollo actual, la automatización de pruebas ni modificaciones directas al código de los sistemas.
