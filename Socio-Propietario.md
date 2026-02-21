@@ -1,0 +1,3 @@
+AutoZone es una empresa de comercialización y distribución de autopartes y refacciones automotrices. De igual forma, trabajamos en alianza con BTSSC, la cual es la plataforma interna de AutoZone enfocada en la gestión, análisis y gobierno de datos.
+
+![alt](https://www.google.com/imgres?q=autozone%20logo&imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2Ff%2Ffc%2FAutoZone_logo.svg%2F1280px-AutoZone_logo.svg.png&imgrefurl=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FFile%3AAutoZone_logo.svg&docid=2OTRSB50N14hhM&tbnid=xq_mZtsARr-8dM&vet=12ahUKEwiciZuD1-mSAxUEJ0QIHU0-EggQnPAOegQIHhAB..i&w=1280&h=161&hcb=2&ved=2ahUKEwiciZuD1-mSAxUEJ0QIHU0-EggQnPAOegQIHhAB)
