@@ -1,0 +1,3 @@
+Actualmente, se presenta un carecimiento de una herramienta centralizada que permita organizar, documentar y dar trazabilidad a las funcionalidades liberadas en cada versión del sistema. Esta situación dificulta el seguimiento adecuado de los cambios realizados y genera desorden en la gestión de la información asociada a cada liberación.
+
+Adicionalmente, existe una falta de claridad en el alcance de las pruebas, lo que provoca retrabajo y aumenta los riesgos durante la validación previa a la salida a producción. Esto impacta negativamente en la eficiencia del proceso y en la comunicación entre las distintas áreas involucradas.
